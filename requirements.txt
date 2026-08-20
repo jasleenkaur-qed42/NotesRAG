@@ -1,0 +1,6 @@
+sentence-transformers>=2.7.0
+chromadb>=0.5.0
+python-frontmatter>=1.1.0
+google-genai>=1.0.0
+rich>=13.7.0
+FastAPI
